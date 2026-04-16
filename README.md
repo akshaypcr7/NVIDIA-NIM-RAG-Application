@@ -1,1 +1,1 @@
-# NVIDIA-NIM-RAG-Application
+# Nvidia-NIM
